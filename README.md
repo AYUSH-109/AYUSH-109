@@ -2,10 +2,10 @@
 ---
 
 ### 🚀 What I Do
-* 🛡️ **Security & System Tools:** Built static analysis engines to detect malicious zero-day payloads in npm packages[cite: 1].
-* 🤖 **AI & Event-Driven Systems:** Architecting context-aware AI CRMs with dynamic cost-routing and live WebSocket analytics[cite: 1].
-* 💻 **Full-Stack Applications:** Developing responsive, micro-animated user interfaces and scalable database backends[cite: 1].
-* 🏆 **Competitive Programming:** 1st Rank in **GFG CodeRush** (MITS)[cite: 1] | Actively solving DSA problems in C++[cite: 1].
+* 🛡️ **Security & System Tools:** Built static analysis engines to detect malicious zero-day payloads in npm packages.
+* 🤖 **AI & Event-Driven Systems:** Architecting context-aware AI CRMs with dynamic cost-routing and live WebSocket analytics.
+* 💻 **Full-Stack Applications:** Developing responsive, micro-animated user interfaces and scalable database backends.
+* 🏆 **Competitive Programming:** 1st Rank in **GFG CodeRush** (MITS) | Actively solving DSA problems in C++.
 
 ---
 
@@ -43,17 +43,8 @@
 
 | Project | Tech Stack | Highlights |
 | :--- | :--- | :--- |
-| **Malicious NPM Package Detector**[cite: 1] | `React`, `Node.js`, `Express`, `RegEx`[cite: 1] | Supply-chain security platform running IoC sandbox scans to detect zero-day payloads in npm modules[cite: 1]. |
-| **Seat Alloc**[cite: 1] | `React`, `Tailwind CSS`, `Framer Motion`, `REST APIs`[cite: 1] | Automated exam seating tool with drag-and-drop CSV parser, dynamic hall grid layouts, and PDF export[cite: 1]. |
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AYUSH-109&show_icons=true&theme=radical&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AYUSH-109&layout=compact&theme=radical&hide_border=true" height="165" alt="Top Languages" />
-</div>
+| **Malicious NPM Package Detector** | `React`, `Node.js`, `Express`, `RegEx` | Supply-chain security platform running IoC sandbox scans to detect zero-day payloads in npm modules. |
+| **Seat Alloc** | `React`, `Tailwind CSS`, `Framer Motion`, `REST APIs` | Automated exam seating tool with drag-and-drop CSV parser, dynamic hall grid layouts, and PDF export. |
 
 ---
 
